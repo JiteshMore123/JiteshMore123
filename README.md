@@ -24,7 +24,7 @@
 ## Featured Project: QuickLoan on AWS
 
 ```mermaid
-flowchart LR
+flowchart TD
     U[Users] --> DNS[No-IP Dynamic DNS] --> ALB
     subgraph VPC["VPC 10.10.0.0/16"]
         ALB[Application Load Balancer] --> TG[Target Group]
