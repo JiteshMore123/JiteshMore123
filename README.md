@@ -5,7 +5,7 @@
 <img src="https://readme-typing-svg.demolab.com?center=true&vCenter=true&width=500&lines=Infrastructure+%26+Cloud+Operations+Engineer;Learning+AWS+and+DevOps" alt="Infrastructure and Cloud Operations Engineer"/>
 
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jiteshmore858@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/YOUR_LINKEDIN)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jitesh-more-9b14a9215)
 
 </div>
 
