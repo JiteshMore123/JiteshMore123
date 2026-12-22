@@ -42,4 +42,4 @@ More AWS DevOps projects.
 
 ## GitHub Activity
 <img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight" alt="GitHub streak"/>
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&theme=tokyo-night" alt="Activity graph" width="100%"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=..." alt="Activity graph" width="100%"/>
